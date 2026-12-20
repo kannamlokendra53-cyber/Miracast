@@ -1,9 +1,0 @@
-app/build.gradle.kts
-app/src/main/AndroidManifest.xml
-app/src/main/res/values/strings.xml
-app/src/main/java/com/miracast/app/MainActivity.kt
-app/src/main/java/com/miracast/app/MainViewModel.kt
-app/src/main/java/com/miracast/app/Sound.kt
-app/src/main/java/com/miracast/app/dlna/DlnaController.kt
-app/src/main/java/com/miracast/app/dlna/DlnaDiscovery.kt
-app/src/main/java/com/miracast/app/dlna/MediaServer.kt
